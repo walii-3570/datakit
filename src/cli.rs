@@ -1,15 +1,17 @@
 pub fn run() {
-    println!("{}", "=".repeat(32));
+    println!("{}", "=".repeat(36));
     println!("          DATAKIT v0.1.0");
-    println!("{}", "=".repeat(32));
+    println!("{}", "=".repeat(36));
 
     println!();
-    println!("DATASET Processing Toolkit");
+    println!("Dataset Processing Toolkit");
+
     println!();
-    println!("Available Commands");
+    println!("Available commands:");
     println!();
-    println!("inspect");
-    println!("stats");
-    println!("clean");
-    println!("validate");
+
+    println!("  inspect  - Inspect a dataset");
+    println!("  stats    - Calculate statistics");
+    println!("  clean    - Clean a dataset");
+    println!("  validate - Validate a dataset");
 }
